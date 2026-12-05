@@ -86,7 +86,7 @@ exports.courseEnrollmentEmail = (courseName, name) => {
         Please log in to your learning dashboard to access the course materials and start your learning.
       </p>
 
-      <a class="cta" href="https://www.techtalkerz.in/dashboard">Go to Dashboard</a>
+      <a class="cta" href="https://www.techtalkerz.in">Go to Dashboard</a>
 
     </div>
 

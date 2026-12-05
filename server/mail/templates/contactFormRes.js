@@ -74,7 +74,7 @@ exports.contactUsEmail = (
   
   <body>
       <div class="container">
-          <a href="https://localhost:3000"><img class="logo"
+          <a href="https://www.techtalkerz.in"><img class="logo"
                   src="https://res.cloudinary.com/daomfdik5/image/upload/v1796372970/rzp_logo_pkpjih.png" alt="TechTalkerz Logo"/></a>
           <div class="message">Contact Form Confirmation</div>
           <div class="body">
