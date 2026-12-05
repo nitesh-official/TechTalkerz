@@ -28,8 +28,8 @@ The repository is split into two apps:
 
 | App | Stack | Runs on | Source |
 | --- | --- | --- | --- |
-| **Client** | Create React App (React 19), Redux Toolkit, Tailwind CSS, React Router | `http://localhost:3000` | [`src/`](src) |
-| **Server** | Express 5, Mongoose, JWT, Cloudinary, Nodemailer, Razorpay | `http://localhost:4000` | [`server/`](server) |
+| **Client** | Create React App (React 19), Redux Toolkit, Tailwind CSS, React Router | `https://techtalkerz.in/` | [`src/`](src) |
+| **Server** | Express 5, Mongoose, JWT, Cloudinary, <s>Nodemailer</s> Brevo, Razorpay | `https://techtalkerz.onrender.com` | [`server/`](server) |
 
 ---
 
@@ -77,7 +77,7 @@ The repository is split into two apps:
 | Database | MongoDB with Mongoose 9 |
 | Auth | `jsonwebtoken`, `bcrypt`, `otp-generator` |
 | Storage | Cloudinary (`cloudinary` v2) for thumbnails, images and lecture videos |
-| Email | Nodemailer with HTML templates (`server/mail/templates`) |
+| Email | <s>Nodemailer</s> Brevo with HTML templates (`server/mail/templates`) |
 | Payments | Razorpay (`razorpay` v2) |
 
 ---
@@ -177,6 +177,12 @@ FOLDER_NAME=TechTalkerz            # Cloudinary folder for uploads
 MAIL_HOST=smtp.gmail.com
 MAIL_USER=your_email@gmail.com
 MAIL_PASS=your_app_password
+
+#BREVO
+
+BREVO_API_KEY=
+
+#JWT
 
 JWT_SECRET=any_long_random_string
 
@@ -465,6 +471,6 @@ Released under the [MIT License](LICENSE) © 2026 Nitesh Singh Kushwaha.
 
 **TechTalkerz** — *learn, build, teach.*
 
-<sub>Built with the MERN stack, Tailwind CSS, Cloudinary, Nodemailer and Razorpay.</sub>
+<sub>Built with the MERN stack, Tailwind CSS, Cloudinary, <s>Nodemailer</s> Brevo and Razorpay.</sub>
 
 </div>
